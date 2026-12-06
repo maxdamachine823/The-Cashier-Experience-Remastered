@@ -1,3 +1,3 @@
 # The-Cashier-Experience-Remastered
 A compiled scratch game i made, using scratch, turbowarp, and inno setup
-I just put this here to unlock more features
+The index.html is available for no download play, but also to make my apk making possible using median
